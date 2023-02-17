@@ -1,5 +1,6 @@
 Harpia is an Android app still in development that will help
 Airplane Pilots(Private and Commercial), to navigate the Brazilian Skies!
+It still lacking a lot of features and refinements. im doing all by myself, be patient!
 
 Main / Welcome screen:
 
